@@ -180,6 +180,20 @@ textarea,
   color: #1a202c;
 }
 
+.post p + p {
+  margin-top: 0.65rem;
+}
+
+.post a {
+  color: #503090;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.post a:hover {
+  color: #3f2573;
+}
+
 /* Responsive Table Wrapper */
 .table-container {
   overflow-x: auto;
